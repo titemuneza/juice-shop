@@ -1,0 +1,7 @@
+services:
+  juice-shop:
+    image: devmugisha/juice-shop-cat:v6
+    container_name: juice-shop-compose
+    ports:
+      - "3002:3000"
+    restart: unless-stopped
